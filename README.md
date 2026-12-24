@@ -6,9 +6,13 @@
 
 **[Download the illustrated walkthrough](https://github.com/fatimamubasherr/cs465_full_stack_web_application/raw/refs/heads/main/docs/index.html)** · Open the HTML in a browser to try three simulated API requests offline.
 
-A traveler can browse trips without signing in. A staff member can open the same catalog in an Angular dashboard, edit a departure date and check that the change appears in the public listing.
+## About Travlr
 
-I extended this coursework application to connect the dashboard to authenticated trip management. The interesting part was deciding where to enforce the rules. Angular controls which actions a visitor sees. Express checks each write request, even when it comes directly from an API client.
+When I built the Shopify store for Riabeel Botanical Beauty, I spent a lot of time on the part customers never see. Once someone places an order, how does the person packing it book a shipment and keep track of it?
+
+That’s the side of Travlr I wanted to explore, too. Imagine the Gale Reef trip moves from Friday to Saturday. A traveler needs to see the right date. Someone on the team needs a way to change it. And both of them need to be looking at the same trip.
+
+I extended this coursework project with an Angular dashboard and an Express REST API backed by MongoDB. My favorite test takes the dashboard out of the picture entirely. Send the edit from Postman without a login token. Does the server still say no?
 
 [Read the routes](app_api/routes/index.js) · [Trace a trip update](app_api/controllers/trips.js) · [Run the walkthrough](docs/walkthrough.md)
 
