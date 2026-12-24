@@ -4,7 +4,9 @@
 
 <img src="docs/dusk.svg" alt="A sailboat crossing a mountain bay at dusk" width="480">
 
-**[Download the illustrated walkthrough](https://github.com/fatimamubasherr/cs465_full_stack_web_application/raw/refs/heads/main/docs/index.html)** · Open the HTML in a browser to try three simulated API requests offline.
+**[Open the interactive walkthrough ↗](https://fatimamubasherr.github.io/cs465_full_stack_web_application/)** · [Download for offline use](https://github.com/fatimamubasherr/cs465_full_stack_web_application/raw/refs/heads/main/docs/index.html)
+
+Try three simulated API requests to see how Travlr handles public browsing and authenticated edits.
 
 ## About Travlr
 
